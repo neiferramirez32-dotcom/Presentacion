@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Formulario de Contacto</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 50px;
+        background-image: url(imahen/fodo.jpeg); 
+        background-size: cover ; 
+        background-repeat: no-repeat;
+        background-position: center;
+        color: #fdfdfd; }
+        nav a { margin: 0 15px; text-decoration: none; color: #007BFF; }
+        form { max-width: 400px; margin: 0 auto; text-align: left; }
+        label { display: block; margin: 10px 0 5px; }
+        input, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+        button { margin-top: 10px; padding: 10px 20px; }
+        .contenedor-flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 5px; 
+}
+    .contencito{
+        display: flex;
+        justify-content: left;
+        gap: 20px;
+
+    }
+    .formu{
+        nav a { margin: 0 15px; text-decoration: none; color: #007BFF; }
+        form { max-width: 400px; margin: 0 auto; text-align: left; }
+        label { display: block; margin: 10px 0 5px; }
+        input, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+        button { margin-top: 10px; padding: 10px 20px; }
+
+
+    }
+    .estu{
+        display: flex;
+        justify-content: left;
+        gap: 25px;
+         
+
+
+    }
+    .xt{
+        display: flex;
+        
+        gap: 25px;
+
+    }
+    .sex{
+        display: flex;
+        
+        gap: 5px;
+
+    }
+    </style>
+</head>
+<body>
+    <h1>Formulario de Contacto</h1>
+    <div class="contenedor-flex">
+    <img src="imahen/lirili-larila-cactus-elephant-meme-character-wearing-sandals-surreal-art.png" alt="Imagen decorativa" width="300" />
+    <form action="/action_page.php">
+  <fieldset>
+    <legend>Personal Details:</legend>
+    <select name="Options" id="Options">
+    <option value="option">1</option>
+     <option value="option">2</option>
+     <option value="option">3</option>
+     <option value="option">4</option>
+    </select>
+    
+    <form action="#" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required /><br>
+        <div class="contencito">
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">Maculino</label>
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">Femenino</label>
+</div>
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" name="email" required /><br>
+
+
+        <input type="date"><br>
+
+
+        
+        
+        
+        
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+
+        </fieldset>
+
+    
+    
+    <br>
+    <br>
+    <br>
+    <div class="formu">
+    <fieldset>
+    <legend></legend>
+    <label for="nombre">Escribe tu Nombres</label>
+    <input type="text" id="nombre" name="nombre" required /><br>
+    <label for="nombre">Escribe tu Apellidos</label>
+    <input type="text" id="nombre" name="nombre" required /><br>
+
+    <h2>¿Que valoracion le das a la publicacion</h2><br>
+
+    <div class="contencito">
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">1</label>
+
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">2</label>
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">3</label>
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">4</label>
+        <input type="radio" id="html" name="fav_language" value="HTML">
+        <label for="html">5</label>
+        
+
+
+        
+
+        
+
+</div>
+<br>
+<br>
+<br>
+<h2>¿Que Asignatura has estudiado?  </h2><br>
+<div class="estu">
+
+        <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+        <label for="vehicle1"> JAVA Script</label><br>
+        <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+        <label for="vehicle2"> CSS</label><br>
+        <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+        <label for="vehicle3"> HTML</label><br>
+        </div>
+        <h2>Selecciona tu alineacion ideal </h2><br>
+
+
+         <label for="cars">Elije :</label>
+     <select id="cars" name="Linea" size="5" >
+    <option value="Jugador">Cristiano</option>
+    <option value="Jugardor">Messi</option>
+    <option value="Jugador">Mbape</option>
+    <option value="Jugador">Luchito</option>
+     </select><br><br>
+     
+     <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+
+
+
+    
+
+
+    </div>
+    <div class="esta">
+        <fieldset>
+    <legend>Rellenar</legend>
+    <h2>¿Que Idioma hablas?</h2><br>
+    <div class="xt">
+        
+        <br>
+    <input type="radio" id="html" name="fav_language" value="HTML">
+  <label for="html">Ingles</label><br>
+  <input type="radio" id="css" name="fav_language" value="CSS">
+  <label for="css">Aleman</label><br>
+  <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+  <label for="javascript">Frances</label>
+  </div>
+  <br>
+    <br>
+  <select name="Options" id="Options">
+    
+    <option value="option">USB</option>
+     <option value="option">HDD</option>
+     <option value="option">NVM</option>
+    </select>
+    <table>
+        <tr>
+        <th><label for="nombre">Escribe tu Nombres</label></th>
+        <th><label for="nombre">Escribe tu Apellidos</label></th>
+        </tr>
+        <tr>
+            <td><input type="text" id="nombre" name="nombre" required /></td>
+            <td><input type="text" id="nombre" name="nombre" required /></td>
+        </tr>
+    
+ 
+    
+  
+
+    </table>
+    <div class="esta">
+        <fieldset>
+    <legend>Indique sus preferencias por favor</legend>
+    <select id="cars" name="Linea" size="5" >
+    <option value="Jugador">Hombre</option>
+    <option value="Jugardor">Mujer</option>
+     </select>
+     <div class="sex">
+     <input type="radio" id="html" name="fav_language" value="HTML">
+  <label for="html">Hombre</label><br>
+  <input type="radio" id="css" name="fav_language" value="CSS">
+  <label for="html">Mujer</label><br>
+  </div>
+  <table>
+    <tr>
+        <th>Elija una fecha</th>
+        <th>  <input type="date"></th>
+    </tr>
+   
+
+
+  
+ 
+  </table>
+    
+
+
+
+
+
+    </div>
+    
+    
+
+<nav>
+        <button><a href="index.html">Inicio</a></button>
+        <button><a href="formaciones.html">Formaciones</a></button>
+        <button><a href="parientes.html">Parientes</a></button>
+    </nav>
+
+
+</body>
+</html>
